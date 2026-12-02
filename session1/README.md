@@ -1,5 +1,5 @@
 
-#Session 1 - Python Foundations 🐍
+# Session 1 - Python Foundations 🐍
 
 Welcome to our first session in the **MSP AI Committee – 2027 Season!**
 
