@@ -14,14 +14,6 @@ Our goal is to build a solid foundation in Artificial Intelligence, develop prac
 
 Throughout this journey, we'll explore different AI domains through technical sessions, hands-on tasks, and practical projects.
 
-## Track Content
-
-| Section | Description |
-|---|---|
-| [Sessions](./Sessions) | Session slides, code, explanations, and materials |
-| [Tasks](./Tasks) | Assignments and practical exercises |
-| [Resources](./Resources) | Additional learning materials and useful references |
-| [Projects](./Projects) | Projects and practical applications |
 
 ## Learning Journey
 
