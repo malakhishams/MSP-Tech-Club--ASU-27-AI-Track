@@ -1,6 +1,6 @@
 # MSP 27 | Artificial Intelligence Track
 
-Welcome to the **MSP Tech Club – Season 27 AI Track!** 
+Welcome to the **MSP Tech Club – Season 27 AI Track!**
 
 This repository is the central hub for everything related to our AI journey throughout the season.
 
@@ -14,12 +14,23 @@ Our goal is to build a solid foundation in Artificial Intelligence, develop prac
 
 Throughout this journey, we'll explore different AI domains through technical sessions, hands-on tasks, and practical projects.
 
+## Track Leadership
+
+The AI Track is led by the AI Head, alongside our dedicated Vice Heads, who help guide the team's learning journey and contribute to preparing the technical content throughout the season.
+
+| Role | GitHub |
+|------|--------|
+| **AI Head** | [Malak Hisham](https://github.com/malakhishams) |
+| **AI Vice Head** | [Haneen Tarek](https://github.com/Haneen-Tarek1) |
+| **AI Vice Head** | [Mariam Mohey](https://github.com/maryammohey8-cloud) |
+| **AI Vice Head** | [Rawan Osama](https://github.com/rawan-6320) |
+| **AI Vice Head** | [Kareem Maged](https://github.com/Kareem-Maged) |
 
 ## Learning Journey
 
 The track will cover different topics, gradually building on the knowledge and skills acquired throughout the season.
 
-*More details about the learning roadmap will be added as the season progresses.*
+*More details on the learning roadmap will be added as the season progresses.*
 
 ## How to Use This Repository
 
