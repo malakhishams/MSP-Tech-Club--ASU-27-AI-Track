@@ -75,6 +75,7 @@ The session introduces the following tools and libraries:
 | [Session Slides](https://github.com/malakhishams/MSP-Tech-Club--ASU-27-AI-Track/tree/main/session2/slides) | The presentation covering the theoretical concepts and topics discussed during the session. |
 | [Notebook Explanation Video](https://drive.google.com/drive/folders/1ilrd0ygEBtagwLrFY94yYrMklAPftHf0?usp=sharing) | A video walkthrough explaining the notebook and its practical implementation. |
 | [Session Notebook](https://github.com/malakhishams/MSP-Tech-Club--ASU-27-AI-Track/tree/main/session2/session%20notebook) | The notebook used during the session to demonstrate the concepts in practice. |
+| [Extra Notebook Explanation Video ](https://drive.google.com/file/d/1cKbevLKofGtYNyj6etv4WpSn1MqniSJp/view?usp=sharing) | [Extra notebook]() demonestrating the session concepts using the task data (was uploaded after task deadline for support) |
 
 ##  Practical Session
 
