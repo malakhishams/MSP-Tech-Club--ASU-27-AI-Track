@@ -16,7 +16,7 @@ Throughout this journey, we'll explore different AI domains through technical se
 
 ## Track Leadership
 
-The AI Track is led by the AI Head, alongside our dedicated Vice Heads, who help guide the team's learning journey and contribute to preparing the technical content throughout the season.
+The AI Track is led by the AI Head, alongside our dedicated Vice Heads, and our team leaders who help guide the team's learning journey and contribute to preparing the technical content throughout the season.
 
 | Role | GitHub |
 |------|--------|
@@ -25,6 +25,9 @@ The AI Track is led by the AI Head, alongside our dedicated Vice Heads, who help
 | **AI Vice Head** | [Mariam Mohey](https://github.com/maryammohey8-cloud) |
 | **AI Vice Head** | [Rawan Osama](https://github.com/rawan-6320) |
 | **AI Vice Head** | [Kareem Maged](https://github.com/Kareem-Maged) |
+
+
+and we can't forget our amazing team leaders: [Mariam Gharib](https://github.com/mariamgharib553), [Mariam Hazzaa](https://github.com/mariamhazzaa), [Wegdan Ashraf](https://github.com/wegdanashraf27-spe), [Basmala Mahmoud](https://github.com/itsbasmala), [Noureldin Anter](https://github.com/Nourelden85), [Ahmed Sabry](https://github.com/AhmedSabry345), [Abdulrahman Elkhayat](https://github.com/SheikhWalter), [Arsanious Nabil](https://github.com/arsanious12)
 
 ## Learning Journey
 
