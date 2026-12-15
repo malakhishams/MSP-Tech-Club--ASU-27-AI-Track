@@ -92,6 +92,11 @@ The session includes a hands-on implementation of **Simple Linear Regression and
 Participants will calculate prediction errors, experiment with different weights and bias values, implement Gradient Descent from scratch, and observe how different Learning Rates affect the optimization process.
 
 
+## Recorded Videos
+
+- [Linear Regression Implementation (from scratch)](https://drive.google.com/file/d/1NF7iY2yCyInLjsuOu29WJIzgQs7WHtEp/view?usp=drive_link)
+- [Linear Regression using scikit learn](https://drive.google.com/file/d/1j5DKNwm_m2nPS4Rcq3nKbtpGJsSY4P89/view?usp=drive_link)
+
 ## Recommended Learning
 
 To get the most out of this session:
