@@ -106,6 +106,7 @@ Participants are encouraged to follow along with the notebook, experiment with t
 | [Session Slides](https://github.com/malakhishams/MSP-Tech-Club--ASU-27-AI-Track/tree/main/session3/slides) | The presentation covering the theoretical concepts and topics discussed during the session. |
 | [Session Notebook](https://github.com/malakhishams/MSP-Tech-Club--ASU-27-AI-Track/tree/main/session3/notebook) | The notebook used during the session to demonstrate and apply the preprocessing techniques in practice. |
 | [Imbalanced Data Hndling Recording](https://drive.google.com/file/d/1BPLkVUAtQfQ7X_hHPwZyV6_WEuIXPPvh/view?usp=drive_link) | A video walkthrough covering imbalanced datasets and different resampling techniques, including Random Oversampling, SMOTE, Random Undersampling, and Hybrid Resampling. |
+| [Extra Notebook Explanation Video ](https://drive.google.com/file/d/1g_-xlMs-ry7i4nP3LLCy9yNT-KFeoD4g/view?usp=drive_link) | Extra notebook demonestrating the session concepts |
 
 ## Recommended Learning
 
